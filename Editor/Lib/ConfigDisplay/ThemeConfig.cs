@@ -846,6 +846,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
                 "checked"
             },
@@ -864,6 +865,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
                 { "bg", new ClassTagPropertyHolder(){ properties = new StringListValue(){ "background-image" } } }
@@ -880,6 +882,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
             },
             extendFields = new StringListValue(){
                 PropertyFormatter.FormatPropertyExtensionName(nameof(BaseCoreProperties.colors), PropertyFormatter.PropertyExtensionContext.Core)
@@ -964,6 +967,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
                 "checked"
             },
@@ -1015,6 +1019,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
                 "checked"
             },
@@ -1312,6 +1317,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
                 { "image", new ClassTagPropertyHolder(){ properties = new StringListValue(){ "--unity-image"} } }
@@ -1343,6 +1349,7 @@ namespace ZoboUI.Core
             enabled = true,
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
             },
             extendFields = new StringListValue(){
                 PropertyFormatter.FormatPropertyExtensionName(nameof(BaseCoreProperties.colors), PropertyFormatter.PropertyExtensionContext.Core)
@@ -1562,6 +1569,7 @@ namespace ZoboUI.Core
                 },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -1669,6 +1677,7 @@ namespace ZoboUI.Core
                 },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -1696,6 +1705,7 @@ namespace ZoboUI.Core
                     },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -1751,6 +1761,7 @@ namespace ZoboUI.Core
             },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -1786,6 +1797,7 @@ namespace ZoboUI.Core
             },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -1849,6 +1861,7 @@ namespace ZoboUI.Core
             },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -1880,6 +1893,7 @@ namespace ZoboUI.Core
             },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             tagPropertyMap = new ClassTagToUssPropertyDictionary(){
@@ -2023,6 +2037,7 @@ namespace ZoboUI.Core
             },
             modifierVariations = new StringListValue(){
                 "hover",
+				"group-hover",
                 "focus",
             },
             extendFields = new StringListValue(){

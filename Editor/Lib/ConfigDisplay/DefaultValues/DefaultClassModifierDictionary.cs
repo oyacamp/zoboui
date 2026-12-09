@@ -12,6 +12,7 @@ namespace ZoboUI.Editor
         public DefaultClassModifierDictionary()
         {
             this.AddKeyValue("hover", $"{GENERATED_CLASS_TEMPLATE_STRING}:hover");
+            this.AddKeyValue("group-hover", $".group:hover {GENERATED_CLASS_TEMPLATE_STRING}");
 
             this.AddKeyValue("focus", $"{GENERATED_CLASS_TEMPLATE_STRING}:focus");
             this.AddKeyValue("checked", $"{GENERATED_CLASS_TEMPLATE_STRING}:checked");
